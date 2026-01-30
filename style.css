@@ -1,0 +1,36 @@
+html,
+body{
+    width: 100vw;
+    height: 100vh;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.animation {
+    width: 150px;
+    height: 150px;
+    background-color: rgb(67, 67, 214);
+    margin: 20px;
+    position: absolute;
+    left: 10px;
+    top: 10px;
+    animation-name: position;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-fill-mode: forwards;
+    animation-timing-function: linear;
+    animation-direction: alternate;
+}
+
+@keyframes position{
+    0% {
+        left: 10px;
+    }
+    100% {
+        left: 80%;
+    }
+}
